@@ -1,0 +1,11 @@
+torch
+transformers>=4.36
+scikit-learn
+pandas
+numpy
+matplotlib
+shap
+captum
+streamlit
+fastapi
+uvicorn
