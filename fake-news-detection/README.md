@@ -30,7 +30,7 @@ Fill these in from `reports/results.json` after running `python src/evaluate.py`
 
 | Model | Accuracy | Precision | Recall | F1 |
 |---|---|---|---|---|
-| TF-IDF + Logistic Regression (baseline) | | | | |
+| TF-IDF + Logistic Regression (baseline)2 | | | | |
 | TF-IDF + Naive Bayes (baseline) | | | | |
 | TF-IDF + Linear SVM (baseline) | | | | |
 | BERT | | | | |
